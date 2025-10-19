@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment6</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Aitzhanov</h1>
+    
+    <nav class="nav">
+        <button onclick="showSection('part1')">Part 1</button>
+        <button onclick="showSection('part2')">Part 2</button>
+        <button onclick="showSection('part3')">Part 3</button>
+        <button onclick="showSection('part4')">Part 4</button>
+    </nav>
+
+    <!-- Part 1: Introduction to JavaScript -->
+    <section id="part1">
+        <h2>Part 1: Introduction to JavaScript</h2>
+        
+        <div class="task">
+            <h3>Task 0: First Script</h3>
+            <p>Check the browser console for the output.</p>
+            <button onclick="showAlert()">Show Alert</button>
+        </div>
+        
+        <div class="task">
+            <h3>Task 1: Variables & Operators</h3>
+            <p>Check the browser console for the output.</p>
+            <button onclick="demoVariables()">Run Variable Demo</button>
+        </div>
+    </section>
+
+    <!-- Part 2: DOM Manipulation -->
+    <section id="part2" style="display:none">
+        <h2>Part 2: DOM Manipulation</h2>
+        
+        <div class="task">
+            <h3>Task 2: Changing Content</h3>
+            <p id="changeable-text">This text will change when you click the button.</p>
+            <button onclick="changeText()">Change Text</button>
+        </div>
+        
+        <div class="task">
+            <h3>Task 3: Changing Styles</h3>
+            <div class="container" id="style-container">
+                <p>This is a container whose style can be changed.</p>
+            </div>
+            <button onclick="changeBackground()">Change Background Color</button>
+            <button onclick="changeFontSize()">Change Font Size</button>
+        </div>
+        
+        <div class="task">
+            <h3>Task 4: Creating & Removing Elements</h3>
+            <ul id="item-list">
+                <li>Initial Item 1</li>
+                <li>Initial Item 2</li>
+            </ul>
+            <button onclick="addItem()">Add Item</button>
+            <button onclick="removeItem()">Remove Item</button>
+        </div>
+    </section>
+
+    <!-- Part 3: Events -->
+    <section id="part3" style="display:none">
+        <h2>Part 3: Events</h2>
+        
+        <div class="task">
+            <h3>Task 5: Mouse Events</h3>
+            <div class="box" id="color-box" 
+                 onmouseover="changeBoxColor('over')" 
+                 onmouseout="changeBoxColor('out')">
+                Hover over me!
+            </div>
+        </div>
+        
+        <div class="task">
+            <h3>Task 6: Keyboard Events</h3>
+            <input type="text" id="keyboard-input" placeholder="Type something here">
+            <p>Current value: <span id="display-value"></span></p>
+        </div>
+        
+        <div class="task">
+            <h3>Task 7: Form Validation</h3>
+            <form id="validation-form">
+                <div>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name">
+                </div>
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email">
+                </div>
+                <div>
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password">
+                </div>
+                <button type="submit">Submit</button>
+            </form>
+            <p id="form-error" class="error"></p>
+        </div>
+    </section>
+
+    <!-- Part 4: Mini Project - Interactive To-Do List -->
+    <section id="part4" style="display:none">
+        <h2>Part 4: Mini Project - Interactive To-Do List</h2>
+        
+        <div class="task">
+            <div>
+                <input type="text" id="task-input" placeholder="Enter a new task">
+                <button onclick="addTask()">Add Task</button>
+            </div>
+            
+            <ul id="task-list">
+                <!-- Tasks will be added here -->
+            </ul>
+        </div>
+    </section>
+    <script src="script/main.js"></script>
+</body>
+</html>
